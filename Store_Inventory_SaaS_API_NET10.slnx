@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Application/Application.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="Store_Inventory_SaaS_API_NET10/Store_Inventory_SaaS_API_NET10.csproj" />
+</Solution>

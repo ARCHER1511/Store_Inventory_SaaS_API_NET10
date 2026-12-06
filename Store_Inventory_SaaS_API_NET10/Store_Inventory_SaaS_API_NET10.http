@@ -1,0 +1,6 @@
+@Store_Inventory_SaaS_API_NET10_HostAddress = http://localhost:5157
+
+GET {{Store_Inventory_SaaS_API_NET10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
