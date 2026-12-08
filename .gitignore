@@ -55,3 +55,13 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+#shouldn't be tracked
+.vs/
+Infrastructure/obj
+Infrastructure/bin
+Domain/obj
+Domain/bin
+Application/obj
+Application/bin
+Store_Inventory_SaaS_API_NET10/obj
+Store_Inventory_SaaS_API_NET10/bin
