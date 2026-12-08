@@ -1,6 +1,8 @@
-﻿namespace Domain.Entities
+﻿using Microsoft.AspNetCore.Identity;
+
+namespace Domain.Entities
 {
-    public class AppUser
+    public class AppUser : IdentityUser
     {
 
     }

@@ -7,7 +7,6 @@
   </PropertyGroup>
 	<ItemGroup>
 		<Folder Include="Configs\" />
-		<Folder Include="Data\" />
 		<Folder Include="DI\" />
 		<Folder Include="Interfaces\" />
 		<Folder Include="Repos\" />
@@ -16,7 +15,10 @@
 		<PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.9" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.9" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.9" />
-		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.9"/>
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.9" />
+	</ItemGroup>
+	<ItemGroup>
+	  <ProjectReference Include="..\Domain\Domain.csproj" />
 	</ItemGroup>
 
 </Project>
